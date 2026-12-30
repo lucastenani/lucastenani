@@ -7,9 +7,9 @@
 
 ## 👋 About me
 
-Full Stack Engineer with 7+ years of experience building scalable web applications from frontend to backend. Proficient in React, Next.js, TypeScript, NestJS, Node.js, and PostgreSQL.
+Full stack engineer with 7+ years of experience building web products, from frontend to backend. Since late 2026, I've been working as a Forward Deployed Engineer: I work directly with founders and clients, from discovery and requirements to building and demoing the solution.
 
-Currently specializing in Applied AI Engineering, with focus on LLMs, RAG architectures, autonomous AI agents, prompt engineering, and AI-driven system design. Experienced in integrating AI models into real-world applications to build scalable and impactful software solutions.
+My stack is TypeScript, React, Next.js, Node.js, NestJS, and PostgreSQL. Lately I focus on applied AI: LLM-powered agents, RAG architectures, MCP integrations, and human-in-the-loop workflows where AI handles routine work and people approve what matters.
 
 Always exploring the next frontier of software engineering, AI, automation, and emerging technologies.
 
